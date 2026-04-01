@@ -9,7 +9,7 @@ const apiKey = "AIzaSyB5tttuw9_wVr8fXwy - VTILblOIzJcfo8s";
 const genAI = new GoogleGenerativeAI(apiKey);
 
 const model = genAI.getGenerativeModel({
-  model: "gemini-1.5-flash",
+  model: "gemini-3-flash-preview",
 });
 
 const generationConfig = {
